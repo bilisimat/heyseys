@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getProduct, listProducts, visibleCategories } from '@/lib/catalog';
+import { getProduct, homePicks, listProducts, visibleCategories } from '@/lib/catalog';
 import { p } from './fixtures';
 
 const all = [
@@ -31,4 +31,19 @@ describe('visibleCategories', () => {
 describe('getProduct', () => {
   it('slug ile bulur', () => expect(getProduct(all, 'd')?.id).toBe('d'));
   it('gizli ürünü bulmaz', () => expect(getProduct(all, 'c')).toBeUndefined());
+});
+
+describe('homePicks', () => {
+  const all = [
+    p({ id: 'c1', category: 'cantalar' }),
+    p({ id: 'c2', category: 'cantalar' }),
+    p({ id: 'c3', category: 'cantalar' }),
+    p({ id: 'b1', category: 'bereler' }),
+    p({ id: 'b2', category: 'bereler', stock: 0 }), // tükendi
+    p({ id: 'a1', category: 'aksesuarlar' }),
+    p({ id: 'h1', category: 'cantalar', hidden: true }),
+  ];
+  it('tükenmemiş, gizli olmayan ürünleri kategorileri sırayla dolaşarak seçer', () =>
+    expect(homePicks(all, 4).map((x) => x.id)).toEqual(['c1', 'b1', 'a1', 'c2']));
+  it('yeterli ürün yoksa olanı döner', () => expect(homePicks(all, 10).map((x) => x.id)).toEqual(['c1', 'b1', 'a1', 'c2', 'c3']));
 });

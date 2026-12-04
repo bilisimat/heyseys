@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
   images: { unoptimized: true },
+  // İki kök layout var ((kok) ve [locale]); statik 404.html için tek sayfa.
+  experimental: { globalNotFound: true },
   turbopack: {
     rules: {
       "*.css": {

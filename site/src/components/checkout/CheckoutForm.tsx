@@ -101,11 +101,14 @@ function CheckoutForm({ items, totals }: Pick<ReturnType<typeof useResolvedCart>
   };
 
   const err = (k: keyof CheckoutInput) => (errors[k] ? tr(errors[k]!) : undefined);
-  const link = (slug: string) => (chunks: ReactNode) => (
-    <a href={lp(locale, `/yasal/${slug}/`)} target="_blank" rel="noopener" className="font-semibold text-mor underline decoration-mor/30 underline-offset-4 hover:decoration-mor">
-      {chunks}
-    </a>
-  );
+  const link = (slug: string) =>
+    function LegalLink(chunks: ReactNode) {
+      return (
+        <a href={lp(locale, `/yasal/${slug}/`)} target="_blank" rel="noopener" className="font-semibold text-mor underline decoration-mor/30 underline-offset-4 hover:decoration-mor">
+          {chunks}
+        </a>
+      );
+    };
 
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-14">

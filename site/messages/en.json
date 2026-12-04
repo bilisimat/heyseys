@@ -65,7 +65,37 @@
     }
   },
   "story": {
-    "title": "Our story"
+    "title": "Our story",
+    "eyebrow": "about heysey's",
+    "lead": "Handmade bags inspired by nature, the sea and the most beautiful colours of summer.",
+    "p1": "Heysey's designs handmade bags inspired by nature, the sea and the most beautiful colours of summer. Each design brings a vintage spirit together with modern touches, and is made carefully by hand, one at a time.",
+    "p2": "Every stitch is part of a story inspired by nature. Thank you for supporting handmade work.",
+    "quote1": "Handmade with love, worn with personality.",
+    "quote2": "A little color, a little chaos, a lot of Heysey's.",
+    "quoteSource": "heysey's, Instagram",
+    "valuesTitle": "A heysey's piece",
+    "values": [
+      {
+        "title": "100% handmade",
+        "text": "Every piece is crocheted entirely by hand, one at a time."
+      },
+      {
+        "title": "Recycled cotton yarn",
+        "text": "Durable materials help it keep its shape for a long time."
+      },
+      {
+        "title": "Light, everyday",
+        "text": "Light enough to carry with you every day."
+      },
+      {
+        "title": "One of a kind",
+        "text": "Because it's handmade, each piece may differ slightly. That's what makes it yours."
+      }
+    ],
+    "imageAlt": "heysey's crochet bags and beanies",
+    "ctaTitle": "Ready to find your colour?",
+    "cta": "Explore the collection",
+    "follow": "Follow on Instagram"
   },
   "collection": {
     "title": "Collection",
@@ -215,5 +245,97 @@
     "items": "Your order",
     "continue": "Continue shopping",
     "none": "There is no order to show."
+  },
+  "home": {
+    "eyebrow": "THE HEYSEY'S COLLECTION",
+    "title": "A colourful story, stitch by stitch.",
+    "titleLines": [
+      "A colourful",
+      "story,",
+      "*stitch by stitch.*"
+    ],
+    "tagline": "Just like you, full of colour.",
+    "lead": "Bags, beanies and accessories inspired by nature, the sea and the colours of summer. Each one crocheted by hand, one at a time.",
+    "cta": "Explore the collection",
+    "ctaStory": "Our story",
+    "facts": [
+      "Handmade in Türkiye",
+      "Recycled cotton yarn",
+      "Every piece a little different"
+    ],
+    "badge": "handmade • one by one • heysey's • ",
+    "spotlight": "Spotlight",
+    "marquee": [
+      "Handmade",
+      "Colourful",
+      "Made one by one",
+      "Just like you"
+    ],
+    "picksEyebrow": "Picks",
+    "picksTitle": "Picks from the collection",
+    "picksLead": "Fresh out of the yarn basket this week.",
+    "seeAll": "See all",
+    "categoriesEyebrow": "Categories",
+    "categoriesTitle": "Pick your colour",
+    "categoryCount": "{count, plural, one {# item} other {# items}}",
+    "howEyebrow": "How it's made",
+    "howTitle": "Every piece starts with a single stitch.",
+    "howLead": "Some of our pieces are ready in stock; others are crocheted for you once you order. The product page always tells you which.",
+    "how": [
+      {
+        "title": "In stock",
+        "text": "Already crocheted and waiting to be packed.",
+        "meta": "Ships within 1–3 business days"
+      },
+      {
+        "title": "Made to order",
+        "text": "Once you order, we start from the first stitch and make it for you.",
+        "meta": "Ships within 15 business days"
+      },
+      {
+        "title": "Sold out",
+        "text": "This piece is gone for now. Leave your email and we'll let you know when it's made again.",
+        "meta": "Notify me"
+      }
+    ],
+    "materials": [
+      "100% handmade",
+      "Recycled cotton yarn",
+      "Light and durable",
+      "Small differences make it unique"
+    ],
+    "instaEyebrow": "Instagram",
+    "instaTitle": "Heysey's girl energy",
+    "instaCta": "Follow on Instagram",
+    "instaAlt": "heysey's Instagram post",
+    "storyQuote": "A little color, a little chaos, a lot of Heysey's.",
+    "storyQuoteSource": "@heyseys_bag",
+    "storyText": "Heysey's designs handmade bags inspired by nature, the sea and the most beautiful colours of summer. Each design brings a vintage spirit together with modern touches.",
+    "storyCta": "Read our story"
+  },
+  "legal": {
+    "draft": "Draft text, awaiting legal review",
+    "draftNote": "This text is a draft; it will be reviewed by the brand's lawyer or accountant before going live.",
+    "nav": "Legal pages",
+    "seller": "Seller information",
+    "sellerFields": {
+      "title": "Company name",
+      "address": "Address",
+      "taxOffice": "Tax office",
+      "taxNumber": "Tax number",
+      "mersis": "MERSIS number",
+      "kep": "KEP address",
+      "email": "Email",
+      "instagram": "Instagram"
+    },
+    "pending": "To be provided by the brand",
+    "updated": "Last updated: draft"
+  },
+  "notFound": {
+    "title": "This stitch slipped.",
+    "text": "The page you're looking for doesn't exist or has moved. Head back to the collection to find your colour.",
+    "cta": "Explore the collection",
+    "home": "Home",
+    "label": "404 · Page not found"
   }
 }

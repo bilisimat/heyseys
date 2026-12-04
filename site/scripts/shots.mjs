@@ -10,7 +10,14 @@ if (process.env.CART) await page.addInitScript((c) => localStorage.setItem('heys
 page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
 page.on('pageerror', (e) => errors.push(String(e)));
 await page.goto('http://localhost:4173' + path, { waitUntil: 'networkidle' });
-if (Number(scrollTo)) { await page.mouse.wheel(0, Number(scrollTo)); }
+// SWEEP=1: tembel görseller yüklensin diye sayfayı baştan sona kaydır
+if (process.env.SWEEP) {
+  const h = await page.evaluate(() => document.documentElement.scrollHeight);
+  for (let y = 0; y < h; y += 500) { await page.evaluate((v) => window.scrollTo(0, v), y); await page.waitForTimeout(120); }
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.waitForLoadState('networkidle');
+}
+if (Number(scrollTo)) { await page.evaluate((v) => window.scrollTo(0, v), Number(scrollTo)); await page.waitForTimeout(600); }
 // tüm belirme animasyonlarını bitir
 await page.evaluate(() => document.querySelectorAll('[data-reveal]').forEach((e) => e.setAttribute('data-in', '')));
 await page.waitForTimeout(1800);

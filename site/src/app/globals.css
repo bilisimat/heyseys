@@ -169,6 +169,34 @@
 @keyframes belir {
   from { opacity: 0; }
 }
+/* Başlık satırları maskeden yükselir */
+@keyframes satir {
+  from { transform: translateY(108%) rotate(3deg); }
+}
+/* İşaretleyici kalemi: lime vurgu soldan sağa çekilir */
+@keyframes isaret {
+  from { background-size: 0% 0.42em; }
+}
+.vurgu {
+  background-image: linear-gradient(var(--color-lime), var(--color-lime));
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  background-size: 100% 0.42em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding-inline: 0.04em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .vurgu { animation: isaret 1.1s var(--ease-akis) 0.9s both; }
+}
+/* 404: yumaktan sarkan ip çözülür */
+@keyframes ip-dus {
+  from { stroke-dashoffset: 260; }
+}
+/* Dönen yuvarlak rozet */
+@keyframes don {
+  to { transform: rotate(360deg); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

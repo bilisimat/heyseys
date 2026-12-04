@@ -65,7 +65,37 @@
     }
   },
   "story": {
-    "title": "Hikâyemiz"
+    "title": "Hikâyemiz",
+    "eyebrow": "heysey's hakkında",
+    "lead": "Doğadan, denizden ve yazın en güzel renklerinden ilham alan el yapımı çantalar.",
+    "p1": "Heysey's, doğadan, denizden ve yazın en güzel renklerinden ilham alan el yapımı çantalar tasarlar. Her tasarım, vintage ruhunu modern dokunuşlarla buluşturur ve özenle, tek tek elde üretilir.",
+    "p2": "Her ilmek, doğadan ilham alan bir hikâyenin parçasıdır. El emeğini desteklediğiniz için teşekkür ederiz.",
+    "quote1": "Handmade with love, worn with personality.",
+    "quote2": "A little color, a little chaos, a lot of Heysey's.",
+    "quoteSource": "heysey's, Instagram",
+    "valuesTitle": "Bir heysey's parçası",
+    "values": [
+      {
+        "title": "%100 el emeği",
+        "text": "Her parça tamamen elde, tek tek örülür."
+      },
+      {
+        "title": "Geri dönüştürülmüş penye ip",
+        "text": "Dayanıklı malzeme sayesinde formunu uzun süre korur."
+      },
+      {
+        "title": "Hafif, günlük",
+        "text": "Hafif yapısıyla her gün yanında taşıyabilirsin."
+      },
+      {
+        "title": "Benzersiz",
+        "text": "El yapımı olduğu için her ürün küçük farklılıklar gösterebilir. Bu, onu senin yapar."
+      }
+    ],
+    "imageAlt": "heysey's örgü çantalar ve bereler",
+    "ctaTitle": "Rengini bulmaya hazır mısın?",
+    "cta": "Koleksiyonu keşfet",
+    "follow": "Instagram'da takip et"
   },
   "collection": {
     "title": "Koleksiyon",
@@ -215,5 +245,97 @@
     "items": "Sipariş içeriği",
     "continue": "Alışverişe devam",
     "none": "Görüntülenecek bir sipariş yok."
+  },
+  "home": {
+    "eyebrow": "HEYSEY'S KOLEKSİYONU",
+    "title": "Renkli bir ilmek hikâyesi.",
+    "titleLines": [
+      "Renkli bir",
+      "*ilmek*",
+      "hikâyesi."
+    ],
+    "tagline": "Kendin gibi, rengârenk.",
+    "lead": "Doğadan, denizden ve yazın renklerinden ilham alan çantalar, bereler ve aksesuarlar. Hepsi tek tek, elde örülür.",
+    "cta": "Koleksiyonu keşfet",
+    "ctaStory": "Hikâyemiz",
+    "facts": [
+      "Türkiye'de elde örülür",
+      "Geri dönüştürülmüş penye ip",
+      "Her parça biraz farklı"
+    ],
+    "badge": "el yapımı • tek tek örülür • heysey's • ",
+    "spotlight": "Öne çıkan",
+    "marquee": [
+      "El yapımı",
+      "Rengârenk",
+      "Tek tek örülür",
+      "Kendin gibi"
+    ],
+    "picksEyebrow": "Seçkiler",
+    "picksTitle": "Koleksiyondan seçkiler",
+    "picksLead": "Bu hafta örgü sepetinden çıkanlar.",
+    "seeAll": "Tümünü gör",
+    "categoriesEyebrow": "Kategoriler",
+    "categoriesTitle": "Rengini seç",
+    "categoryCount": "{count} ürün",
+    "howEyebrow": "Nasıl örülüyor",
+    "howTitle": "Her parça bir ilmekle başlar.",
+    "howLead": "Ürünlerimizin bir kısmı hazır stokta bekler, bir kısmı siparişin gelince senin için örülür. Ürün sayfasında hangisi olduğu her zaman yazar.",
+    "how": [
+      {
+        "title": "Stokta",
+        "text": "Hazır örülmüş, paketlenmeyi bekliyor.",
+        "meta": "1–3 iş günü içinde kargoda"
+      },
+      {
+        "title": "Sipariş üzerine",
+        "text": "Siparişin gelince ilk ilmekten başlayıp senin için öreriz.",
+        "meta": "15 iş günü içinde kargoda"
+      },
+      {
+        "title": "Tükendi",
+        "text": "Bu parça şimdilik bitti. E-postanı bırak, yeniden örülünce haber verelim.",
+        "meta": "Gelince haber ver"
+      }
+    ],
+    "materials": [
+      "%100 el emeği",
+      "Geri dönüştürülmüş penye ip",
+      "Hafif ve dayanıklı",
+      "Küçük farklılıklar onu benzersiz kılar"
+    ],
+    "instaEyebrow": "Instagram",
+    "instaTitle": "Heysey's girl energy",
+    "instaCta": "Instagram'da takip et",
+    "instaAlt": "heysey's Instagram gönderisi",
+    "storyQuote": "A little color, a little chaos, a lot of Heysey's.",
+    "storyQuoteSource": "@heyseys_bag",
+    "storyText": "Heysey's, doğadan, denizden ve yazın en güzel renklerinden ilham alan el yapımı çantalar tasarlar. Her tasarım, vintage ruhunu modern dokunuşlarla buluşturur.",
+    "storyCta": "Hikâyemizi oku"
+  },
+  "legal": {
+    "draft": "Taslak metin, avukat onayı bekliyor",
+    "draftNote": "Bu metin taslaktır; yayına girmeden önce markanın avukatı ya da mali müşaviri tarafından gözden geçirilecektir.",
+    "nav": "Yasal sayfalar",
+    "seller": "Satıcı bilgileri",
+    "sellerFields": {
+      "title": "Unvan",
+      "address": "Adres",
+      "taxOffice": "Vergi dairesi",
+      "taxNumber": "Vergi numarası",
+      "mersis": "MERSİS numarası",
+      "kep": "KEP adresi",
+      "email": "E-posta",
+      "instagram": "Instagram"
+    },
+    "pending": "Marka sahibinden alınacak",
+    "updated": "Son güncelleme: taslak"
+  },
+  "notFound": {
+    "title": "Bu ilmek kaçmış.",
+    "text": "Aradığın sayfa yok ya da yeri değişmiş. Koleksiyona dönüp rengini bulabilirsin.",
+    "cta": "Koleksiyonu keşfet",
+    "home": "Ana sayfa",
+    "label": "404 · Sayfa bulunamadı"
   }
 }

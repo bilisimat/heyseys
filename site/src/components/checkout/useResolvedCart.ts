@@ -19,12 +19,15 @@ export function useResolvedCart() {
 
   const resolved = useMemo(() => resolveCart(hydrated ? lines : [], PRODUCTS), [hydrated, lines]);
   const totals = useMemo(() => cartTotals(resolved.items), [resolved.items]);
+  const needsFix = hydrated && resolved.adjusted.length > 0;
+
+  // Bildirim bayrağı render sırasında türetilir (efekt içinde setState yerine);
+  // depoya yazma ise dış sistemle eşitleme olduğu için efektte kalır.
+  if (needsFix && !adjustedNotice) setAdjustedNotice(true);
 
   useEffect(() => {
-    if (!hydrated || resolved.adjusted.length === 0) return;
-    setAdjustedNotice(true);
-    replace(resolved.items.map((i) => ({ productId: i.product.id, qty: i.qty })));
-  }, [hydrated, resolved, replace]);
+    if (needsFix) replace(resolved.items.map((i) => ({ productId: i.product.id, qty: i.qty })));
+  }, [needsFix, resolved.items, replace]);
 
   return { hydrated, items: resolved.items, totals, adjustedNotice };
 }
