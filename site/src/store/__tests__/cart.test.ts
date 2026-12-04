@@ -22,4 +22,9 @@ describe('useCart', () => {
     useCart.getState().clear();
     expect(useCart.getState().lines).toEqual([]);
   });
+  it('replace satırları güncel listeyle değiştirir', () => {
+    useCart.getState().add('a', 3);
+    useCart.getState().replace([{ productId: 'b', qty: 1 }]);
+    expect(useCart.getState().lines).toEqual([{ productId: 'b', qty: 1 }]);
+  });
 });

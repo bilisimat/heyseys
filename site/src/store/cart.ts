@@ -9,6 +9,8 @@ interface CartState {
   setQty(id: string, qty: number): void;
   remove(id: string): void;
   clear(): void;
+  /** Güncel ürün verisiyle uzlaştırılmış satırları yazar (bkz. resolveCart). */
+  replace(lines: CartLine[]): void;
 }
 
 export const useCart = create<CartState>()(
@@ -27,6 +29,7 @@ export const useCart = create<CartState>()(
         })),
       remove: (id) => set((s) => ({ lines: s.lines.filter((l) => l.productId !== id) })),
       clear: () => set({ lines: [] }),
+      replace: (lines) => set({ lines }),
     }),
     { name: 'heyseys-cart', storage: createJSONStorage(() => safeStorage) },
   ),
