@@ -2,5 +2,64 @@
   "meta": {
     "title": "heysey's · El yapımı örgü çanta ve aksesuar",
     "description": "Renkli bir ilmek hikâyesi. Elde örülen çantalar, bereler ve aksesuarlar."
+  },
+  "common": {
+    "skip": "İçeriğe geç",
+    "draft": "Taslak"
+  },
+  "announce": {
+    "items": ["El yapımı", "Kendine özgü", "Türkiye'de elde örülür", "2.000 TL ve üzeri ücretsiz kargo"]
+  },
+  "nav": {
+    "main": "Ana menü",
+    "mobile": "Mobil menü",
+    "menu": "Menü",
+    "home": "heysey's ana sayfa",
+    "all": "Koleksiyon",
+    "story": "Hikâyemiz",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "language": "Dil",
+    "cart": "Sepet",
+    "cartLabel": "Sepet, {count, plural, =0 {boş} other {# ürün}}",
+    "categories": {
+      "cantalar": "Çantalar",
+      "bereler": "Bereler",
+      "atkilar": "Atkılar",
+      "aksesuarlar": "Aksesuarlar"
+    }
+  },
+  "region": {
+    "label": "Teslimat",
+    "tr": "Türkiye",
+    "intl": "Yurt dışı",
+    "trHint": "TL fiyatlar, sepet ve güvenli ödeme",
+    "intlHint": "Siparişler Etsy mağazamız üzerinden",
+    "banner": "Yurt dışı siparişlerimizi Etsy üzerinden alıyoruz.",
+    "bannerCta": "Etsy mağazasına git"
+  },
+  "footer": {
+    "headline": "Kendin gibi, rengârenk.",
+    "follow": "Instagram'da takip et",
+    "allProducts": "Tüm ürünler",
+    "shop": "Koleksiyon",
+    "brand": "heysey's",
+    "legal": "Yasal",
+    "contact": "İletişim",
+    "contactNote": "Sorular, kişiye özel siparişler ve toplu siparişler için yazın.",
+    "copyright": "© heysey's, {year}",
+    "made": "Türkiye'de, elde örülür.",
+    "draftNote": "Bu site bir taslaktır.",
+    "legalPages": {
+      "mesafeli-satis": "Mesafeli satış sözleşmesi",
+      "on-bilgilendirme": "Ön bilgilendirme formu",
+      "kvkk": "KVKK aydınlatma metni",
+      "iade-ve-kargo": "İade ve kargo",
+      "cerez": "Çerez politikası",
+      "iletisim": "İletişim"
+    }
+  },
+  "story": {
+    "title": "Hikâyemiz"
   }
 }

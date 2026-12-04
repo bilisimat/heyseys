@@ -103,6 +103,62 @@
   .kap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: max(5vw, 18px); }
 }
 
+/* ---------- Hareket ----------
+   Kaydırınca belirme: RevealScript html'e data-js, görünen öğeye data-in koyar.
+   JavaScript yoksa ya da azaltılmış hareket seçiliyse hiçbir şey gizlenmez. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-js] [data-reveal] {
+    transition:
+      opacity 0.9s var(--ease-akis) var(--gecikme, 0ms),
+      transform 0.9s var(--ease-akis) var(--gecikme, 0ms),
+      clip-path 1.6s var(--ease-akis) var(--gecikme, 0ms);
+  }
+  html[data-js] [data-reveal]:not([data-in]) {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  html[data-js] [data-reveal='olcek']:not([data-in]) {
+    transform: translateY(18px) scale(0.96);
+  }
+  /* ilmek çizgisi soldan sağa dikilir */
+  html[data-js] [data-stitch][data-reveal]:not([data-in]) {
+    opacity: 1;
+    transform: none;
+    clip-path: inset(0 100% 0 0);
+  }
+  html[data-js] [data-stitch][data-in] {
+    clip-path: inset(0 0 0 0);
+  }
+
+  /* Sayfalar arası geçiş: tam sayfa yüklemede tarayıcının view transition'ı */
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root) {
+    animation: 240ms var(--ease-akis) both sayfa-cik;
+  }
+  ::view-transition-new(root) {
+    animation: 560ms var(--ease-akis) both sayfa-gir;
+  }
+}
+
+@keyframes sayfa-cik {
+  to { opacity: 0; transform: translateY(-10px); }
+}
+@keyframes sayfa-gir {
+  from { opacity: 0; transform: translateY(22px); }
+}
+/* Açılışta yükselen satırlar (kahraman alanı); JS gerektirmez */
+@keyframes yuksel {
+  from { opacity: 0; transform: translateY(0.6em); }
+}
+@keyframes maske-ac {
+  from { clip-path: inset(12% 12% 12% 12% round 48px); transform: scale(1.08); }
+}
+@keyframes belir {
+  from { opacity: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

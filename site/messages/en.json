@@ -2,5 +2,64 @@
   "meta": {
     "title": "heysey's · Handmade crochet bags and accessories",
     "description": "A colourful story, stitch by stitch. Hand-crocheted bags, beanies and accessories."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "draft": "Draft"
+  },
+  "announce": {
+    "items": ["Handmade", "One of a kind", "Hand-crocheted in Türkiye", "Free shipping in Türkiye over ₺2,000"]
+  },
+  "nav": {
+    "main": "Main menu",
+    "mobile": "Mobile menu",
+    "menu": "Menu",
+    "home": "heysey's home",
+    "all": "Collection",
+    "story": "Our story",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "cart": "Cart",
+    "cartLabel": "Cart, {count, plural, =0 {empty} one {# item} other {# items}}",
+    "categories": {
+      "cantalar": "Bags",
+      "bereler": "Beanies",
+      "atkilar": "Scarves",
+      "aksesuarlar": "Accessories"
+    }
+  },
+  "region": {
+    "label": "Delivery",
+    "tr": "Türkiye",
+    "intl": "International",
+    "trHint": "Prices in TL, cart and secure checkout",
+    "intlHint": "Orders through our Etsy shop",
+    "banner": "We take international orders through Etsy.",
+    "bannerCta": "Go to our Etsy shop"
+  },
+  "footer": {
+    "headline": "As colourful as you are.",
+    "follow": "Follow on Instagram",
+    "allProducts": "All products",
+    "shop": "Collection",
+    "brand": "heysey's",
+    "legal": "Legal",
+    "contact": "Contact",
+    "contactNote": "Write to us with questions, custom orders and bulk orders.",
+    "copyright": "© heysey's, {year}",
+    "made": "Crocheted by hand in Türkiye.",
+    "draftNote": "This site is a draft.",
+    "legalPages": {
+      "mesafeli-satis": "Distance sales agreement",
+      "on-bilgilendirme": "Pre-contract information",
+      "kvkk": "Privacy notice",
+      "iade-ve-kargo": "Returns & shipping",
+      "cerez": "Cookie policy",
+      "iletisim": "Contact"
+    }
+  },
+  "story": {
+    "title": "Our story"
   }
 }

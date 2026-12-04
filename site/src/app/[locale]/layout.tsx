@@ -2,7 +2,15 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { RevealScript } from '@/components/motion/RevealScript';
+import { Providers } from '@/components/Providers';
+import { AnnouncementBar } from '@/components/shell/AnnouncementBar';
+import { Footer } from '@/components/shell/Footer';
+import { Header } from '@/components/shell/Header';
+import { SkipLink } from '@/components/shell/SkipLink';
+import { PRODUCTS } from '@/data/products';
 import { routing } from '@/i18n/routing';
+import { visibleCategories } from '@/lib/catalog';
 import { dmSans, manrope } from '../fonts';
 import '../globals.css';
 
@@ -18,6 +26,7 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
   return {
     title: { default: t('title'), template: `%s · heysey's` },
     description: t('description'),
+    icons: { icon: [{ url: 'data:,' }] },
   };
 }
 
@@ -25,11 +34,23 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
+  const categories = visibleCategories(PRODUCTS);
 
   return (
     <html lang={locale} className={`${manrope.variable} ${dmSans.variable}`}>
       <body>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <RevealScript />
+        <NextIntlClientProvider>
+          <Providers>
+            <SkipLink />
+            <AnnouncementBar />
+            <Header locale={locale} categories={categories} />
+            <main id="icerik" tabIndex={-1} className="outline-none">
+              {children}
+            </main>
+            <Footer locale={locale} categories={categories} />
+          </Providers>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
