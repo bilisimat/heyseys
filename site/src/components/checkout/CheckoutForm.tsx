@@ -197,6 +197,7 @@ function CheckoutForm({ items, totals }: Pick<ReturnType<typeof useResolvedCart>
             <Check checked={v.acceptContract} onChange={(x) => set('acceptContract', x)} error={err('acceptContract')}>
               {t.rich('contract', { link: link('mesafeli-satis') })}
             </Check>
+            <p className="px-1 pt-1 text-[13.5px] leading-relaxed text-murekkep-soluk">{t.rich('kvkk', { link: link('kvkk') })}</p>
           </div>
         </Fieldset>
 

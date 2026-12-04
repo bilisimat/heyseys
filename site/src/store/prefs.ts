@@ -3,8 +3,10 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import { guessRegion, type Region } from '@/lib/region';
-import { safeStorage } from '@/lib/safe-storage';
+import { safeStorage, syncAcrossTabs } from '@/lib/safe-storage';
 import { useHydrated } from '@/lib/use-hydrated';
+
+const PREFS_KEY = 'heyseys-prefs';
 
 interface PrefsState {
   /** null: ziyaretçi henüz seçmedi, tahmin kullanılır */
@@ -18,9 +20,11 @@ export const usePrefs = create<PrefsState>()(
       region: null,
       setRegion: (region) => set({ region }),
     }),
-    { name: 'heyseys-prefs', storage: createJSONStorage(() => safeStorage) },
+    { name: PREFS_KEY, storage: createJSONStorage(() => safeStorage) },
   ),
 );
+
+syncAcrossTabs(PREFS_KEY, () => usePrefs.persist.rehydrate());
 
 /** Sunucu çıktısında ve ilk boyamada 'tr' döner; yüklendikten sonra seçim ya da tahmin. */
 export function useRegion(): Region {

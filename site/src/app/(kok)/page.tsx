@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
+import { SITE_ICONS } from '@/lib/site-icons';
 
-export const metadata: Metadata = { title: "heysey's" };
+export const metadata: Metadata = { title: "heysey's", icons: SITE_ICONS };
 
 // Statik çıktıda sunucu yönlendirmesi yok: meta refresh + istemci yönlendirmesi.
 // Yol göreli ("tr/"), böylece site bir alt klasörde yayınlansa da çalışır.

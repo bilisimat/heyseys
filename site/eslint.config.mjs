@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Önizleme paketi (scripts/make-portable.ts çıktısı)
+    "preview/**",
   ]),
 ]);
 

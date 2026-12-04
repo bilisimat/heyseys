@@ -11,6 +11,7 @@ import { SkipLink } from '@/components/shell/SkipLink';
 import { PRODUCTS } from '@/data/products';
 import { routing } from '@/i18n/routing';
 import { visibleCategories } from '@/lib/catalog';
+import { SITE_ICONS } from '@/lib/site-icons';
 import { dmSans, manrope } from '../fonts';
 import '../globals.css';
 
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
   return {
     title: { default: t('title'), template: `%s · heysey's` },
     description: t('description'),
-    icons: { icon: [{ url: 'data:,' }] },
+    icons: SITE_ICONS,
   };
 }
 

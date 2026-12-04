@@ -1,7 +1,9 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
-import { safeStorage } from '@/lib/safe-storage';
+import { safeStorage, syncAcrossTabs } from '@/lib/safe-storage';
 import type { CartLine } from '@/lib/types';
+
+const CART_KEY = 'heyseys-cart';
 
 interface CartState {
   lines: CartLine[];
@@ -31,6 +33,8 @@ export const useCart = create<CartState>()(
       clear: () => set({ lines: [] }),
       replace: (lines) => set({ lines }),
     }),
-    { name: 'heyseys-cart', storage: createJSONStorage(() => safeStorage) },
+    { name: CART_KEY, storage: createJSONStorage(() => safeStorage) },
   ),
 );
+
+syncAcrossTabs(CART_KEY, () => useCart.persist.rehydrate());

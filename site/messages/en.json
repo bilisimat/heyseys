@@ -80,7 +80,7 @@
         "text": "Every piece is crocheted entirely by hand, one at a time."
       },
       {
-        "title": "Recycled cotton yarn",
+        "title": "Bags in recycled t-shirt yarn",
         "text": "Durable materials help it keep its shape for a long time."
       },
       {
@@ -226,6 +226,7 @@
     "consents": "Agreements",
     "preInfo": "I have read and accept the <link>pre-contract information</link>.",
     "contract": "I have read and accept the <link>distance sales agreement</link>.",
+    "kvkk": "Read how we process your personal data in our <link>privacy notice (KVKK)</link>.",
     "submit": "Place order (draft)",
     "errorSummary": "Some fields are missing or incorrect. Please check the marked fields.",
     "errors": {
@@ -260,7 +261,7 @@
     "ctaStory": "Our story",
     "facts": [
       "Handmade in Türkiye",
-      "Recycled cotton yarn",
+      "Bags in recycled t-shirt yarn",
       "Every piece a little different"
     ],
     "badge": "handmade • one by one • heysey's • ",
@@ -300,7 +301,7 @@
     ],
     "materials": [
       "100% handmade",
-      "Recycled cotton yarn",
+      "Bags in recycled t-shirt yarn",
       "Light and durable",
       "Small differences make it unique"
     ],

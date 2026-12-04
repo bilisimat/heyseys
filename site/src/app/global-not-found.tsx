@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import en from '../../messages/en.json';
 import tr from '../../messages/tr.json';
+import { SITE_ICONS } from '@/lib/site-icons';
 import { url } from '@/lib/url';
 import { dmSans, manrope } from './fonts';
 import './globals.css';
@@ -10,7 +11,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: "404 · heysey's",
   robots: { index: false },
-  icons: { icon: [{ url: 'data:,' }] },
+  icons: SITE_ICONS,
 };
 
 function YarnBall() {

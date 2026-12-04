@@ -80,7 +80,7 @@
         "text": "Her parça tamamen elde, tek tek örülür."
       },
       {
-        "title": "Geri dönüştürülmüş penye ip",
+        "title": "Çantalarda geri dönüştürülmüş penye ip",
         "text": "Dayanıklı malzeme sayesinde formunu uzun süre korur."
       },
       {
@@ -226,6 +226,7 @@
     "consents": "Onaylar",
     "preInfo": "<link>Ön bilgilendirme formunu</link> okudum ve onaylıyorum.",
     "contract": "<link>Mesafeli satış sözleşmesini</link> okudum ve onaylıyorum.",
+    "kvkk": "Kişisel verilerinin nasıl işlendiğini <link>KVKK aydınlatma metninde</link> bulabilirsin.",
     "submit": "Siparişi tamamla (taslak)",
     "errorSummary": "Bazı alanlar eksik ya da hatalı. İşaretli alanlara göz at.",
     "errors": {
@@ -260,7 +261,7 @@
     "ctaStory": "Hikâyemiz",
     "facts": [
       "Türkiye'de elde örülür",
-      "Geri dönüştürülmüş penye ip",
+      "Çantalar geri dönüştürülmüş penye ipten",
       "Her parça biraz farklı"
     ],
     "badge": "el yapımı • tek tek örülür • heysey's • ",
@@ -300,7 +301,7 @@
     ],
     "materials": [
       "%100 el emeği",
-      "Geri dönüştürülmüş penye ip",
+      "Çantalarda geri dönüştürülmüş penye ip",
       "Hafif ve dayanıklı",
       "Küçük farklılıklar onu benzersiz kılar"
     ],
