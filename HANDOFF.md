@@ -2,7 +2,7 @@
 
 **Tarih:** 4 Aralık 2026
 **Durum:** 1. aşama (taslak) bitti ve `main`'e birleştirildi; önizleme linki yayında. Sırada 2. aşama var.
-**Git:** Tek dal `main`. `faz-1-taslak` dalı fast-forward ile birleştirilip silindi. Birleştirmeden sonra testler yeniden çalıştırıldı: birim 118/118, uçtan uca 44/44, lint temiz. **Uzak repo (remote) tanımlı değil**; yedek için bkz. §4.
+**Git:** Tek dal `main`. `faz-1-taslak` dalı fast-forward ile birleştirilip silindi. Birleştirmeden sonra testler yeniden çalıştırıldı: birim 118/118, uçtan uca 44/44, lint temiz. **Uzak repo:** https://github.com/bilisimat/heyseys (herkese açık, `origin`). Ek bir yerel yedek de var; bkz. §4.
 
 Başka bir bilgisayarda Claude Code ile devam ederken bu dosyayı ilk iş olarak okut (bkz. §11).
 
@@ -94,7 +94,15 @@ Next.js ile statik bir site. Panel, veritabanı ve gerçek ödeme henüz yok; ü
 
 ## 4. Başka bilgisayara taşıma ve kurulum
 
-Proje klasörü OneDrive Masaüstü'nde, yani OneDrive ile zaten senkronlanıyor. Git uzak reposu yok. GitHub'a taşımak istersen önce bir repo açıp `git remote add origin ...` ile bağla ve `git push -u origin main` çalıştır. Uzun vadede en sağlam yol bu.
+**En kolay yol: GitHub'dan klonla.** Repo `https://github.com/bilisimat/heyseys` adresinde, herkese açık.
+```bash
+git clone https://github.com/bilisimat/heyseys.git
+```
+Push için yeni bilgisayarda `bilisimat` hesabıyla `gh auth login` yapılmalı. Repo herkese açık olduğu için müşteriye ait gizli bilgiler (iyzico anahtarları, sunucu şifreleri, `.env` dosyaları) **asla commit'lenmemeli**; `.env*` zaten `.gitignore`'da.
+
+**Klondan eksik gelenler:** `kaynak/**/*.jpg`, yani Instagram ve Shopier ham fotoğrafları. Bunlar yalnızca `npm run data` için gerekli; gerekirse eski klasörden ayrıca kopyala.
+
+Proje klasörü OneDrive Masaüstü'nde olduğu için OneDrive ile de senkronlanıyor. Klasörü doğrudan taşımak da mümkün.
 
 **Klasörü taşıma** (OneDrive ya da USB/zip):
 - **Kopyalanacaklar:** Klasörün kendisi, `.git` dahil.
@@ -251,8 +259,7 @@ Her birinin yanında, yanlış çıkarsa maliyeti var.
 
 **Hemen:**
 1. Önizleme linkini marka sahibine göster ve geri bildirim topla.
-2. (Önerilir) Repoyu GitHub'daki özel bir repoya bağla (bkz. §4).
-3. Yeni iş için `main`'den yeni bir dal aç (ör. `faz-2-panel`).
+2. Yeni iş için `main`'den yeni bir dal aç (ör. `faz-2-panel`).
 
 **Tasarım belgesindeki aşamalar (§14):**
 - **2. Panel ve veri:**
