@@ -10,7 +10,8 @@
     "test": "vitest run",
     "e2e": "playwright test",
     "serve:out": "serve out -l 4173 --no-clipboard",
-    "data": "tsx scripts/import-shopier.ts && tsx scripts/prepare-logo.ts && tsx scripts/prepare-atmosphere.ts"
+    "data": "tsx scripts/import-shopier.ts && tsx scripts/prepare-logo.ts && tsx scripts/prepare-atmosphere.ts",
+    "preview:build": "tsx scripts/build-preview.ts"
   },
   "dependencies": {
     "motion": "^15.0.1",
