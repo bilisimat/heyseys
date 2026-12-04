@@ -1,0 +1,557 @@
+[
+ {
+  "id": "46234367",
+  "slug": "garden-bloom-bag",
+  "name": "Garden Bloom Bag",
+  "category": "cantalar",
+  "price": 1650,
+  "tags": [],
+  "images": [
+   "/urunler/garden-bloom-bag/01",
+   "/urunler/garden-bloom-bag/02",
+   "/urunler/garden-bloom-bag/03",
+   "/urunler/garden-bloom-bag/04"
+  ],
+  "copyKey": "canta",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "45904340",
+  "slug": "lovely-bag-x-sunset-pop",
+  "name": "Lovely Bag x Sunset Pop",
+  "category": "cantalar",
+  "price": 1200,
+  "tags": [],
+  "images": [
+   "/urunler/lovely-bag-x-sunset-pop/01",
+   "/urunler/lovely-bag-x-sunset-pop/02"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 30,
+   "heightCm": 17,
+   "strapCm": 27
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "44062222",
+  "slug": "daisy-charm",
+  "name": "Daisy Charm",
+  "category": "aksesuarlar",
+  "price": 275,
+  "tags": [],
+  "images": [
+   "/urunler/daisy-charm/01",
+   "/urunler/daisy-charm/02"
+  ],
+  "copyKey": "daisy-charm",
+  "measurements": {},
+  "stock": 18,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false
+ },
+ {
+  "id": "42826136",
+  "slug": "puffy-clutch-bag",
+  "name": "Puffy Clutch Bag",
+  "category": "cantalar",
+  "price": 950,
+  "tags": [],
+  "images": [
+   "/urunler/puffy-clutch-bag/01",
+   "/urunler/puffy-clutch-bag/02",
+   "/urunler/puffy-clutch-bag/03",
+   "/urunler/puffy-clutch-bag/04"
+  ],
+  "copyKey": "canta",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com",
+  "compareAtPrice": 1550
+ },
+ {
+  "id": "47918117",
+  "slug": "twister-bag-kirmizi",
+  "name": "Twister Bag · Kırmızı",
+  "category": "cantalar",
+  "price": 850,
+  "tags": [],
+  "images": [
+   "/urunler/twister-bag-kirmizi/01",
+   "/urunler/twister-bag-kirmizi/02"
+  ],
+  "copyKey": "genel",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "53615899",
+  "slug": "fluffy-beanie-blue-burgundy",
+  "name": "Fluffy Beanie · Blue & burgundy",
+  "category": "bereler",
+  "price": 1150,
+  "tags": [
+   "yeni"
+  ],
+  "images": [
+   "/urunler/fluffy-beanie-blue-burgundy/01"
+  ],
+  "copyKey": "bere",
+  "measurements": {
+   "widthCm": 19,
+   "heightCm": 21
+  },
+  "stock": 1,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "53615891",
+  "slug": "fluffy-beanie-polka",
+  "name": "Fluffy Beanie · Polka",
+  "category": "bereler",
+  "price": 1150,
+  "tags": [
+   "yeni"
+  ],
+  "images": [
+   "/urunler/fluffy-beanie-polka/01"
+  ],
+  "copyKey": "bere",
+  "measurements": {
+   "widthCm": 18,
+   "heightCm": 22
+  },
+  "stock": 1,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "53296517",
+  "slug": "red-statement-shoulder-bag",
+  "name": "Red Statement Shoulder Bag",
+  "category": "cantalar",
+  "price": 3000,
+  "tags": [
+   "limited"
+  ],
+  "images": [
+   "/urunler/red-statement-shoulder-bag/01",
+   "/urunler/red-statement-shoulder-bag/02",
+   "/urunler/red-statement-shoulder-bag/03",
+   "/urunler/red-statement-shoulder-bag/04"
+  ],
+  "copyKey": "red-statement",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "53259813",
+  "slug": "polka-beanie-02",
+  "name": "Polka Beanie · 02",
+  "category": "bereler",
+  "price": 1150,
+  "tags": [],
+  "images": [
+   "/urunler/polka-beanie-02/01"
+  ],
+  "copyKey": "bere-kisa",
+  "measurements": {
+   "widthCm": 19,
+   "heightCm": 25
+  },
+  "stock": 1,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "52991452",
+  "slug": "glam-bag",
+  "name": "Glam Bag",
+  "category": "cantalar",
+  "price": 1650,
+  "tags": [
+   "limited"
+  ],
+  "images": [
+   "/urunler/glam-bag/01",
+   "/urunler/glam-bag/02"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 30,
+   "heightCm": 17,
+   "depthCm": 13.5
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "52748401",
+  "slug": "frou-bag-stone-grey",
+  "name": "Frou Bag · Stone Grey",
+  "category": "cantalar",
+  "price": 2000,
+  "tags": [],
+  "images": [
+   "/urunler/frou-bag-stone-grey/01",
+   "/urunler/frou-bag-stone-grey/02"
+  ],
+  "copyKey": "canta",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "52453986",
+  "slug": "cherry-olive-beanie",
+  "name": "Cherry Olive Beanie",
+  "category": "bereler",
+  "price": 1150,
+  "tags": [],
+  "images": [
+   "/urunler/cherry-olive-beanie/01"
+  ],
+  "copyKey": "bere",
+  "measurements": {
+   "widthCm": 19,
+   "heightCm": 21
+  },
+  "stock": 1,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "52453956",
+  "slug": "berry-crush-beanie",
+  "name": "Berry Crush Beanie",
+  "category": "bereler",
+  "price": 1150,
+  "tags": [],
+  "images": [
+   "/urunler/berry-crush-beanie/01"
+  ],
+  "copyKey": "bere",
+  "measurements": {
+   "widthCm": 20,
+   "heightCm": 23
+  },
+  "stock": 0,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "52358922",
+  "slug": "glam-bag-shine-turquoise",
+  "name": "Glam Bag · Shine Turquoise",
+  "category": "cantalar",
+  "price": 1500,
+  "tags": [],
+  "images": [
+   "/urunler/glam-bag-shine-turquoise/01",
+   "/urunler/glam-bag-shine-turquoise/02",
+   "/urunler/glam-bag-shine-turquoise/03"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 24,
+   "heightCm": 14.5,
+   "depthCm": 14
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "52357998",
+  "slug": "golden-haze",
+  "name": "Golden Haze",
+  "category": "cantalar",
+  "price": 1650,
+  "tags": [],
+  "images": [
+   "/urunler/golden-haze/01",
+   "/urunler/golden-haze/02",
+   "/urunler/golden-haze/03"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 30,
+   "heightCm": 17,
+   "depthCm": 13.5
+  },
+  "stock": 0,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51709727",
+  "slug": "glam-bag-beige",
+  "name": "Glam Bag · Beige",
+  "category": "cantalar",
+  "price": 1250,
+  "tags": [],
+  "images": [
+   "/urunler/glam-bag-beige/01",
+   "/urunler/glam-bag-beige/02",
+   "/urunler/glam-bag-beige/03"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 24,
+   "heightCm": 14.5,
+   "depthCm": 14
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51709719",
+  "slug": "glam-bag-m-size-green",
+  "name": "Glam Bag · M Size · Green",
+  "category": "cantalar",
+  "price": 1250,
+  "tags": [],
+  "images": [
+   "/urunler/glam-bag-m-size-green/01",
+   "/urunler/glam-bag-m-size-green/02",
+   "/urunler/glam-bag-m-size-green/03"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 24,
+   "heightCm": 14.5,
+   "depthCm": 14
+  },
+  "stock": 2,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51650594",
+  "slug": "macbook-case-02-13-inc",
+  "name": "MacBook Case · 02 (13 inç)",
+  "category": "aksesuarlar",
+  "price": 1750,
+  "tags": [],
+  "images": [
+   "/urunler/macbook-case-02-13-inc/01",
+   "/urunler/macbook-case-02-13-inc/02"
+  ],
+  "copyKey": "kilif",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51586457",
+  "slug": "baguette-pink",
+  "name": "Baguette · Pink",
+  "category": "cantalar",
+  "price": 1500,
+  "tags": [],
+  "images": [
+   "/urunler/baguette-pink/01",
+   "/urunler/baguette-pink/02",
+   "/urunler/baguette-pink/03",
+   "/urunler/baguette-pink/04"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 32,
+   "heightCm": 13
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51554301",
+  "slug": "baguette-yellow",
+  "name": "Baguette · Yellow",
+  "category": "cantalar",
+  "price": 1500,
+  "tags": [],
+  "images": [
+   "/urunler/baguette-yellow/01",
+   "/urunler/baguette-yellow/02",
+   "/urunler/baguette-yellow/03",
+   "/urunler/baguette-yellow/04",
+   "/urunler/baguette-yellow/05"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 32,
+   "heightCm": 12
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51554290",
+  "slug": "glam-bag-m-size",
+  "name": "Glam Bag · M Size",
+  "category": "cantalar",
+  "price": 1250,
+  "tags": [],
+  "images": [
+   "/urunler/glam-bag-m-size/01",
+   "/urunler/glam-bag-m-size/02"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 24,
+   "heightCm": 14.5,
+   "depthCm": 14
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51361254",
+  "slug": "tote-bag-combination",
+  "name": "Tote Bag · Combination",
+  "category": "cantalar",
+  "price": 2500,
+  "tags": [],
+  "images": [
+   "/urunler/tote-bag-combination/01",
+   "/urunler/tote-bag-combination/02",
+   "/urunler/tote-bag-combination/03"
+  ],
+  "copyKey": "canta",
+  "measurements": {},
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51270128",
+  "slug": "glam-bag-yellow",
+  "name": "Glam Bag · Yellow",
+  "category": "cantalar",
+  "price": 1250,
+  "tags": [],
+  "images": [
+   "/urunler/glam-bag-yellow/01",
+   "/urunler/glam-bag-yellow/02",
+   "/urunler/glam-bag-yellow/03"
+  ],
+  "copyKey": "canta",
+  "measurements": {
+   "widthCm": 24,
+   "heightCm": 14.5,
+   "depthCm": 14
+  },
+  "stock": 1,
+  "madeToOrder": true,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ },
+ {
+  "id": "51266711",
+  "slug": "beanie-07",
+  "name": "Beanie · 07",
+  "category": "bereler",
+  "price": 1000,
+  "tags": [],
+  "images": [
+   "/urunler/beanie-07/01"
+  ],
+  "copyKey": "bere",
+  "measurements": {
+   "widthCm": 19,
+   "heightCm": 25
+  },
+  "stock": 1,
+  "madeToOrder": false,
+  "prepDays": 15,
+  "soldOutManual": false,
+  "hidden": false,
+  "etsyUrl": "https://heyseys.etsy.com"
+ }
+]

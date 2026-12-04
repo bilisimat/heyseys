@@ -13,6 +13,7 @@ export interface Measurements {
   heightCm?: number;
   strapCm?: number;
   baseCm?: number;
+  depthCm?: number;
 }
 
 export interface Product {
