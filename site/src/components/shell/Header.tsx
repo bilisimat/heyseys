@@ -2,7 +2,8 @@
 
 import { motion, useMotionValueEvent, useScroll } from 'motion/react';
 import { useTranslations } from 'next-intl';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { CART_ADDED_EVENT } from '@/lib/fly-to-cart';
 import type { Category, Locale } from '@/lib/types';
 import { lp, url } from '@/lib/url';
 import { useLocationPath } from '@/lib/use-location-path';
@@ -40,6 +41,13 @@ export function Header({ locale, categories }: { locale: Locale; categories: Cat
   const [hidden, setHidden] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { scrollY } = useScroll();
+
+  // Sepete ekleyince menü gizliyse görünür olsun: uçan görsel sepet butonuna insin.
+  useEffect(() => {
+    const show = () => setHidden(false);
+    window.addEventListener(CART_ADDED_EVENT, show);
+    return () => window.removeEventListener(CART_ADDED_EVENT, show);
+  }, []);
 
   useMotionValueEvent(scrollY, 'change', (y) => {
     const prev = scrollY.getPrevious() ?? 0;

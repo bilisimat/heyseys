@@ -32,6 +32,7 @@ export function CartButton({ locale }: { locale: Locale }) {
     <a
       href={lp(locale, '/sepet/')}
       aria-label={t('cartLabel', { count: n })}
+      data-cart-button=""
       className="group relative flex h-11 items-center gap-2 rounded-full bg-murekkep pr-4 pl-3.5 text-white transition-[transform,background-color] duration-200 ease-yay hover:-translate-y-0.5 hover:bg-mor max-sm:w-11 max-sm:justify-center max-sm:p-0"
     >
       <IconBag className="size-[19px] transition-transform duration-300 ease-yay group-hover:-rotate-6" />

@@ -88,6 +88,59 @@
       "stokta": "In stock",
       "siparis": "Made to order",
       "tukendi": "Sold out"
-    }
+    },
+    "breadcrumb": "Breadcrumb",
+    "qty": "Quantity",
+    "decrease": "Decrease",
+    "increase": "Increase",
+    "add": "Add to cart",
+    "added": "Added to cart",
+    "goCart": "Go to cart",
+    "close": "Close",
+    "maxInCart": "Your cart already has the most you can add of this item.",
+    "split": "{fromStock} from stock, {mto} made to order",
+    "soldOutNote": "This piece is sold out for now. Shall we let you know when it's made again?",
+    "notify": {
+      "label": "Your email",
+      "placeholder": "you@example.com",
+      "button": "Notify me",
+      "thanks": "Thank you! We'll write to you when this piece is back.",
+      "draft": "Draft: your email is not stored.",
+      "error": "Please enter a valid email address."
+    },
+    "intl": {
+      "title": "International delivery",
+      "etsy": "Buy on Etsy",
+      "etsyNote": "We take international orders through Etsy. You can find this piece in our Etsy shop.",
+      "noShip": "This item doesn't ship internationally",
+      "noShipNote": "Message us on Instagram with any questions."
+    },
+    "facts": {
+      "about": "About this piece",
+      "features": "Features",
+      "size": "Size",
+      "care": "Care",
+      "note": "Handmade note",
+      "cm": "{value} cm",
+      "widthCm": "Width",
+      "heightCm": "Height",
+      "strapCm": "Strap length",
+      "baseCm": "Base width",
+      "depthCm": "Depth"
+    },
+    "perks": {
+      "shipping": "Free shipping on orders over {amount}",
+      "returns": "14-day right of withdrawal after delivery",
+      "handmade": "Crocheted by hand, one at a time"
+    },
+    "gallery": {
+      "label": "Product images",
+      "prev": "Previous image",
+      "next": "Next image",
+      "alt": "{name}, image {n} of {total}",
+      "thumb": "Show image {n}"
+    },
+    "related": "You might also like",
+    "relatedAll": "See all"
   }
 }

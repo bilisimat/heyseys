@@ -88,6 +88,59 @@
       "stokta": "Stokta",
       "siparis": "Sipariş üzerine örülür",
       "tukendi": "Tükendi"
-    }
+    },
+    "breadcrumb": "Gezinti",
+    "qty": "Adet",
+    "decrease": "Bir azalt",
+    "increase": "Bir artır",
+    "add": "Sepete ekle",
+    "added": "Sepete eklendi",
+    "goCart": "Sepete git",
+    "close": "Kapat",
+    "maxInCart": "Bu üründen sepetinde ekleyebileceğin en fazla adet var.",
+    "split": "{fromStock} adet stoktan, {mto} adet sipariş üzerine örülür",
+    "soldOutNote": "Bu parça şu an tükendi. Tekrar örüldüğünde haber verelim mi?",
+    "notify": {
+      "label": "E-posta adresin",
+      "placeholder": "ornek@posta.com",
+      "button": "Gelince haber ver",
+      "thanks": "Teşekkürler! Bu parça tekrar satışa çıktığında sana yazacağız.",
+      "draft": "Taslak: e-posta adresi kaydedilmez.",
+      "error": "Geçerli bir e-posta adresi yaz."
+    },
+    "intl": {
+      "title": "Yurt dışına gönderim",
+      "etsy": "Etsy'de satın al",
+      "etsyNote": "Yurt dışı siparişlerimizi Etsy üzerinden alıyoruz. Bu parçayı Etsy mağazamızda bulabilirsin.",
+      "noShip": "Bu ürün yurt dışına gönderilmiyor",
+      "noShipNote": "Sorular için Instagram'dan yazabilirsin."
+    },
+    "facts": {
+      "about": "Ürün hakkında",
+      "features": "Özellikler",
+      "size": "Ölçüler",
+      "care": "Bakım",
+      "note": "El yapımı notu",
+      "cm": "{value} cm",
+      "widthCm": "Genişlik",
+      "heightCm": "Yükseklik",
+      "strapCm": "Askı uzunluğu",
+      "baseCm": "Taban genişliği",
+      "depthCm": "İç derinlik"
+    },
+    "perks": {
+      "shipping": "{amount} ve üzeri siparişlerde ücretsiz kargo",
+      "returns": "Teslimattan sonra 14 gün içinde cayma hakkı",
+      "handmade": "Elde, tek tek örülür"
+    },
+    "gallery": {
+      "label": "Ürün görselleri",
+      "prev": "Önceki görsel",
+      "next": "Sonraki görsel",
+      "alt": "{name}, görsel {n} / {total}",
+      "thumb": "{n}. görseli göster"
+    },
+    "related": "Bunlar da hoşuna gidebilir",
+    "relatedAll": "Tümünü gör"
   }
 }

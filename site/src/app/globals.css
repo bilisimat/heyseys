@@ -103,6 +103,17 @@
   .kap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: max(5vw, 18px); }
 }
 
+/* Akordeon (details): destekleyen tarayıcılarda yumuşak açılır */
+:root { interpolate-size: allow-keywords; }
+@media (prefers-reduced-motion: no-preference) {
+  details.akordeon::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition: block-size 0.45s var(--ease-akis), content-visibility 0.45s allow-discrete;
+  }
+  details.akordeon[open]::details-content { block-size: auto; }
+}
+
 /* ---------- Hareket ----------
    Kaydırınca belirme: RevealScript html'e data-js, görünen öğeye data-in koyar.
    JavaScript yoksa ya da azaltılmış hareket seçiliyse hiçbir şey gizlenmez. */
