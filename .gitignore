@@ -10,3 +10,4 @@ site/next-env.d.ts
 *.log
 .env*
 site/preview/
+*.bundle

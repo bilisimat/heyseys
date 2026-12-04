@@ -1,8 +1,8 @@
 # heysey's e-ticaret sitesi: devir notu
 
 **Tarih:** 4 Aralık 2026
-**Durum:** 1. aşama (taslak) bitti, önizleme linki yayında. Sırada dalın birleştirilmesi ve 2. aşama var.
-**Git:** dal `faz-1-taslak`, son commit `fix: son inceleme bulguları` (5bf8888). `main`'e birleştirilmedi. **Uzak repo (remote) tanımlı değil.**
+**Durum:** 1. aşama (taslak) bitti ve `main`'e birleştirildi; önizleme linki yayında. Sırada 2. aşama var.
+**Git:** Tek dal `main`. `faz-1-taslak` dalı fast-forward ile birleştirilip silindi. Birleştirmeden sonra testler yeniden çalıştırıldı: birim 118/118, uçtan uca 44/44, lint temiz. **Uzak repo (remote) tanımlı değil**; yedek için bkz. §4.
 
 Başka bir bilgisayarda Claude Code ile devam ederken bu dosyayı ilk iş olarak okut (bkz. §11).
 
@@ -94,7 +94,19 @@ Next.js ile statik bir site. Panel, veritabanı ve gerçek ödeme henüz yok; ü
 
 ## 4. Başka bilgisayara taşıma ve kurulum
 
-Proje klasörü OneDrive Masaüstü'nde, yani OneDrive ile zaten senkronlanıyor. Git uzak reposu yok. GitHub'a taşımak istersen önce bir repo açıp `git remote add origin ...` ile bağla.
+Proje klasörü OneDrive Masaüstü'nde, yani OneDrive ile zaten senkronlanıyor. Git uzak reposu yok. GitHub'a taşımak istersen önce bir repo açıp `git remote add origin ...` ile bağla ve `git push -u origin main` çalıştır. Uzun vadede en sağlam yol bu.
+
+**Klasörü taşıma** (OneDrive ya da USB/zip):
+- **Kopyalanacaklar:** Klasörün kendisi, `.git` dahil.
+- **Kopyalanmasına gerek olmayanlar:** `site/node_modules` (en ağır klasör; Windows'a özel ikili dosyalar içeriyor), `site/out`, `site/preview`, `site/test-results`, `site/tsconfig.tsbuildinfo`. Yeni bilgisayarda komutlarla yeniden üretilir.
+- **İki bilgisayarda aynı anda çalışma.** OneDrive `.git` klasörünü dosya dosya senkronladığı için çakışma çıkabilir. Bir bilgisayarda işi bitirip senkronun tamamlanmasını bekledikten sonra diğerinde devam et.
+
+**Git yedeği:** Klasör kökündeki `heyseys-git-yedek.bundle` dosyası tüm git geçmişini tek dosyada tutuyor ve `.gitignore` ile repo dışında. `.git` klasörü bozulursa ya da eksik gelirse:
+```bash
+git bundle verify heyseys-git-yedek.bundle      # sağlam mı
+git clone -b main heyseys-git-yedek.bundle heyseys-yeni
+```
+Bu yedek yalnızca git'teki dosyaları içerir; aşağıdaki git dışı dosyaları ayrıca kopyala.
 
 **Git'te olmayan ama klasörde olanlar:**
 - `kaynak/**/*.jpg` (Instagram ve Shopier ham fotoğrafları, yaklaşık 177 dosya). Yalnızca `npm run data` ile veri ve görselleri yeniden üretmek için gerekli; işlenmiş görseller `site/public/` altında ve git'te.
@@ -238,8 +250,9 @@ Her birinin yanında, yanlış çıkarsa maliyeti var.
 ## 9. Sıradaki işler
 
 **Hemen:**
-1. `faz-1-taslak` dalı için karar ver: yerelde `main`'e birleştir, GitHub'a push edip PR aç ya da olduğu gibi bırak.
-2. Önizleme linkini marka sahibine göster ve geri bildirim topla.
+1. Önizleme linkini marka sahibine göster ve geri bildirim topla.
+2. (Önerilir) Repoyu GitHub'daki özel bir repoya bağla (bkz. §4).
+3. Yeni iş için `main`'den yeni bir dal aç (ör. `faz-2-panel`).
 
 **Tasarım belgesindeki aşamalar (§14):**
 - **2. Panel ve veri:**
