@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+kaynak/**/*.jpg
+*.zip
+.superpowers/
+site/test-results/
+site/playwright-report/
+site/next-env.d.ts
+*.log
+.env*
