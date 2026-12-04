@@ -8,7 +8,12 @@
     "draft": "Draft"
   },
   "announce": {
-    "items": ["Handmade", "One of a kind", "Hand-crocheted in Türkiye", "Free shipping in Türkiye over ₺2,000"]
+    "items": [
+      "Handmade",
+      "One of a kind",
+      "Hand-crocheted in Türkiye",
+      "Free shipping in Türkiye over ₺2,000"
+    ]
   },
   "nav": {
     "main": "Main menu",
@@ -61,5 +66,28 @@
   },
   "story": {
     "title": "Our story"
+  },
+  "collection": {
+    "title": "Collection",
+    "label": "The heysey's collection",
+    "intro": "Every piece is crocheted by hand, one at a time. Colours, textures and small differences make it yours alone.",
+    "count": "{count, plural, one {# piece} other {# pieces}}",
+    "all": "All",
+    "filter": "Categories",
+    "empty": "Nothing in this category right now."
+  },
+  "product": {
+    "badges": {
+      "yeni": "New",
+      "limited": "Limited",
+      "indirim": "Sale",
+      "tukendi": "Sold out",
+      "siparis": "Made to order"
+    },
+    "status": {
+      "stokta": "In stock",
+      "siparis": "Made to order",
+      "tukendi": "Sold out"
+    }
   }
 }

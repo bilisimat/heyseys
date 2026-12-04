@@ -8,7 +8,12 @@
     "draft": "Taslak"
   },
   "announce": {
-    "items": ["El yapımı", "Kendine özgü", "Türkiye'de elde örülür", "2.000 TL ve üzeri ücretsiz kargo"]
+    "items": [
+      "El yapımı",
+      "Kendine özgü",
+      "Türkiye'de elde örülür",
+      "2.000 TL ve üzeri ücretsiz kargo"
+    ]
   },
   "nav": {
     "main": "Ana menü",
@@ -61,5 +66,28 @@
   },
   "story": {
     "title": "Hikâyemiz"
+  },
+  "collection": {
+    "title": "Koleksiyon",
+    "label": "heysey's koleksiyonu",
+    "intro": "Her parça elde, tek tek örülür. Renkler, dokular ve küçük farklılıklar onu sana özel kılar.",
+    "count": "{count} parça",
+    "all": "Tümü",
+    "filter": "Kategoriler",
+    "empty": "Bu kategoride şu an ürün yok."
+  },
+  "product": {
+    "badges": {
+      "yeni": "Yeni",
+      "limited": "Limited",
+      "indirim": "İndirim",
+      "tukendi": "Tükendi",
+      "siparis": "Sipariş üzerine"
+    },
+    "status": {
+      "stokta": "Stokta",
+      "siparis": "Sipariş üzerine örülür",
+      "tukendi": "Tükendi"
+    }
   }
 }
